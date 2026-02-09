@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions Question</title>
+</head>
+<body>
+    <h2>Question 6</h2>
+    <script>
+        function sum(a, b) {
+  return a + b;
+}
+
+document.write(sum(5, 3));
+    </script>
+    <h3>Question 7</h3>
+
+    <script>
+        const toUpper = (text) => text.toUpperCase();
+
+document.write(toUpper("hello"));
+    </script>
+
+    <h4>Question 8</h4>
+    <script>
+        setTimeout(function() {
+  document.write("Time up!");
+}, 2000);
+    </script>
+    <h5>Question 9</h5>
+    <script>
+        function square(num) {
+  return num * num;
+}
+
+document.write(square(4));
+    </script>
+    <h6>Question 10</h6>
+    <script>
+        function printNumbers() {
+  for (let i = 1; i <= 10; i++) {
+    document.write(i);
+  }
+}
+printNumbers();
+</script>
+
+<script>
+function gradeSystem(marks) {
+  if (marks >= 80) {
+    document.write("Grade A");
+  } else if (marks >= 60) {
+    document.write ("Grade B");
+  } else if (marks >= 40) {
+    document.write("Grade C");
+  } else {
+    document.write("Fail");
+  }
+}
+
+gradeSystem(75);
+    </script>
+
+    
+
+</body>
+</html>

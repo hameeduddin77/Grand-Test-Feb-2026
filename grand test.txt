@@ -1,0 +1,109 @@
+JavaScript Assignment Febuary 2026
+
+Q1.
+Ans.
+JavaScript ek programming language hai jo web pages ko interactive banati hai (buttons, forms, animations).
+Web development mein yeh user interaction aur dynamic content ke liye use hoti hai.
+
+Q2.
+Ans.
+Variable data ko store karne ke liye hota hai.
+JavaScript mein variables values ko save, change aur reuse karne ke liye use hote hain.
+
+Q3.
+Ans.
+var: old method, function scope hota hai
+let: block scope hota hai, value change ho sakti hai
+const: block scope, value change nahi hoti
+
+Q4.
+Ans.
+Data type batati hai ke variable kis type ka data rakhta hai.
+Number: let a = 10;
+String: let name = "Ali";
+Boolean: let isPass = true;
+Undefined: let x;
+
+Q5.
+Ans.
+Primitive: simple value (Number, String, Boolean)
+Non-Primitive: complex data (Array, Object), reference type hota hai
+
+Q6.
+Ans.
+Operators operations perform karte hain.
+Arithmetic (+): 5 + 2
+Assignment (=): let x = 10
+Comparison (==): 5 == "5"
+
+Q7.
+Ans.
+= value assign karta hai
+== sirf value compare karta hai
+=== value aur type dono compare karta hai
+
+Q8.
+Ans.
+if else condition check karne ke liye hoti hai.
+let age = 18;
+if(age >= 18){
+  console.log("Adult");
+}else{
+  console.log("Minor");
+}
+
+Q9.
+Ans.
+switch multiple conditions check karta hai.
+break statement execution ko wahin stop karta hai.
+
+Q10.
+Ans.
+if else complex conditions ke liye better hota hai
+switch case fixed values ke liye zyada clear aur readable hota hai
+
+LOOPS(5 Questions)
+Q1.
+Ans.
+Syntax:
+
+for (initialization; condition; increment/decrement) {
+  // code
+}
+Example:
+
+for (let i = 1; i <= 5; i++) {
+  console.log(i);
+}
+
+Q2.
+Ans.
+ loop: Jab iterations ka count pehle se pata ho
+While loop: Jab condition pe depend karta ho
+While loop example:
+Copy code
+Js
+let i = 1;
+while (i <= 5) {
+  console.log(i);
+  i++;
+}
+
+Q3.
+Ans.
+let i = 10;
+do {
+  console.log("Hello");
+} while (i < 5);
+
+Q12.
+Ans.
+Functions ke benefits:
+Code reuse hota hai
+Code short & readable hota hai
+Errors kam hoti hain
+Maintenance easy hoti hai
+Use case:
+Calculator
+Form validation
+Repeated tasks (sum, grade, login check)
